@@ -19,3 +19,7 @@ This is how you create a table in Markdown table:
 ***Links***
 
 [Image Link](https://www.google.com/)
+
+# Table Of Contents
+1.[Chapter 1] (#Heading-2)
+2.[Chapter 2] (#heading-3)
