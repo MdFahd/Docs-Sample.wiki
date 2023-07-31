@@ -18,4 +18,4 @@ This is how you create a table in Markdown table:
 
 ***Links***
 
-[Image Link](www.google.com)
+[Image Link](https://www.google.com/)
