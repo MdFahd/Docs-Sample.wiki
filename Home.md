@@ -16,5 +16,6 @@ This is how you create a table in Markdown table:
 **Uploading Files and Images**
 #### Heading 5
 
-*** Links ***
+***Links***
+
 [Image Link](www.google.com)
